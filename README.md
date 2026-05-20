@@ -46,7 +46,7 @@
 EN / عربية / BD
   
 <p align="center">
-  pierrot dbls dni
+  pierrot dbls/yumes dni
   
 ppl who uses c.ai or shit other apps like that dni and i dont want hazbin hotel fans int w/ me sorry.
   
