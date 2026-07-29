@@ -16,7 +16,7 @@
   <a href="https://www.pinterest.com/blanketbows/">pint</a> ·
   <a href="https://bottleofmilkchan.atabook.org/">atabook</a> .
   <a href="https://guns.lol/nyankitatu">gunslol</a> .
-  <a href="https://pronouns.cc/@pupwood">pronounces (pls check!) </a> .
+  <a href="https://pronouns.cc/@pupwood">prns </a> .
 
 <p align="center">
 
@@ -44,19 +44,6 @@
 
 <p align="center">
 EN / عربية / BD
-  
-<p align="center">
-  pierrot dbls/yumes dni
-  
-ppl who uses c.ai or shit other apps like that dni and i dont want hazbin hotel fans int w/ me sorry.
-  
-<p align="center">
-19+ or adults iwec ok? i will respond late if ionno u/frnds (unless cf)
-
-   <p align="center">
-   ponytown ppl dni list (hvy dni)
-     
-   @WandererInLife @gunlolz @madebymsi @Stellalollies @im-so-silly @Yoshilnwq
 <p align="center">
   
   <img src="https://media.tenor.com/yJ2SaYaPwUsAAAAi/pixel-clouds-discord-divider-clouds.gif" />
