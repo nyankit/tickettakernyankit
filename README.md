@@ -10,13 +10,6 @@
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/cee0cda9-1b34-42e7-9a3b-f9c3fdc9797f/dlx2hzj-196207ed-895e-495a-9f2a-a4dfd8fd3177.png/v1/fill/w_154,h_154,q_80,strp/rsz_1download_8_1_by_daintymwinii2_dlx2hzj-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTU0IiwicGF0aCI6Ii9mL2NlZTBjZGE5LTFiMzQtNDJlNy05YTNiLWY5YzNmZGM5Nzk3Zi9kbHgyaHpqLTE5NjIwN2VkLTg5NWUtNDk1YS05ZjJhLWE0ZGZkOGZkMzE3Ny5wbmciLCJ3aWR0aCI6Ijw9MTU0In1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmltYWdlLm9wZXJhdGlvbnMiXX0.s6H_gkRTTrEydFX-SSw2hIgfT7T6KCEUFmv7Qz2qPEo" />
 
 [![Hits](https://hits.sh/github.com/nyankit.svg?style=plastic&label=circus%20visitors&color=2b11cc&labelColor=2b4074)](https://hits.sh/github.com/nyankit/)
-  
-<p align="center">
-  <a href="https://skittlescutehome.straw.page/">straw</a> ·
-  <a href="https://www.pinterest.com/blanketbows/">pint</a> ·
-  <a href="https://bottleofmilkchan.atabook.org/">atabook</a> .
-  <a href="https://guns.lol/nyankitatu">gunslol</a> .
-  <a href="https://pronouns.cc/@pupwood">prns </a> .
 
 <p align="center">
 
